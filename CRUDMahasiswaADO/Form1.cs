@@ -80,4 +80,13 @@ namespace CRUDMahasiswaADO
             txtNIM.Focus();
         }
 
- 
+        private void label2_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void btnConnect_Click_1(object sender, EventArgs e)
+        {
+            ConnectDatabase();
+        }
+
+      
